@@ -23,7 +23,7 @@ body {
 ================================= */
 .navbar {
   background-color: var(--emerald);
-  padding: 22px 0;
+  padding: 22px 10;
 }
 
 .word-logo {
