@@ -1,0 +1,179 @@
+/* ===============================
+   COLOR VARIABLES
+================================= */
+:root {
+  --emerald: #0F3D3E;
+  --gold: #C6A75E;
+  --champagne: #F5EBDD;
+  --charcoal: #1C1C1C;
+}
+
+/* ===============================
+   GLOBAL
+================================= */
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--champagne);
+  color: var(--charcoal);
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+.navbar {
+  background-color: var(--emerald);
+  padding: 22px 0;
+}
+
+.word-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: white !important;
+  letter-spacing: 1px;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 18px;
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+.hero-section {
+  height: 85vh;
+  background:
+    linear-gradient(rgba(15,61,62,0.85), rgba(15,61,62,0.85)),
+    url("https://images.unsplash.com/photo-1548036328-c9fa89d128fa")
+    center/cover no-repeat;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+.btn-gold {
+  background-color: var(--gold);
+  color: white;
+  border: none;
+}
+
+.btn-gold:hover {
+  background-color: #a98c45;
+  color: white;
+}
+
+/* ===============================
+   SECTION TITLES
+================================= */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--emerald);
+}
+
+/* ===============================
+   CAROUSEL (FIXED PROPERLY)
+================================= */
+.carousel {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.carousel-inner {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.carousel-item {
+  height: 450px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Carousel controls styling */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+  padding: 18px;
+}
+
+/* ===============================
+   CARDS
+================================= */
+.luxury-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.luxury-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--emerald);
+}
+
+/* ===============================
+   FOOTER
+================================= */
+.footer {
+  background-color: var(--emerald);
+  color: white;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+
+  body {
+    padding-top: 80px;
+  }
+
+  .word-logo {
+    font-size: 24px;
+  }
+
+  .hero-section {
+    height: 70vh;
+  }
+
+  .carousel-item {
+    height: 280px;
+  }
+
+  .card-img-top {
+    height: 200px;
+  }
+
+}
